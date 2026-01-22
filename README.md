@@ -1,4 +1,4 @@
-# SYSU Computational Complexity Review / 中山大学计算复杂性复习资料
+# 中山大学计算复杂性期末复习
 
 本仓库整理了中山大学计算机学院**计算复杂性 (Computational Complexity)** 课程的期末复习资料、证明题解析及往年真题汇总。
 
